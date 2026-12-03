@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Observability Collector</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <header class="app-header">
+            <h1>🔍 Observability Collector</h1>
+            <div class="header-info">
+                <span id="connection-status" class="status-indicator status-disconnected">Disconnected</span>
+                <span id="last-update" class="last-update">--:--:--</span>
+            </div>
+        </header>
+
+        <main class="app-main">
+            <section id="app-list-section" class="section">
+                <h2>Monitored Applications</h2>
+                <div id="app-list" class="app-list">
+                    <div class="loading">Loading...</div>
+                </div>
+            </section>
+
+            <section id="app-detail-section" class="section hidden">
+                <div class="app-header-detail">
+                    <button id="back-to-list" class="btn btn-secondary">← Back to Apps</button>
+                    <h2 id="app-detail-name">App Name</h2>
+                </div>
+
+                <div class="metrics-grid">
+                    <div class="metric-card">
+                        <div class="metric-value" id="metric-last-hearbeat">--</div>
+                        <div class="metric-label">Last Heartbeat</div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-value" id="metric-process-count">--</div>
+                        <div class="metric-label">Active Processes</div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-value" id="metric-process-running">--</div>
+                        <div class="metric-label">Running</div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-value" id="metric-error-count">--</div>
+                        <div class="metric-label">Errors</div>
+                    </div>
+                </div>
+
+                <h3>Processes</h3>
+                <div id="process-list" class="process-list">
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ObservabilityCollector.Contracts/ObservabilityCollector.Contracts.csproj" />
+    <Project Path="src/ObservabilityCollector.Core/ObservabilityCollector.Core.csproj" />
+    <Project Path="src/ObservabilityCollector.Client/ObservabilityCollector.Client.csproj" />
+    <Project Path="src/ObservabilityCollector.Api/ObservabilityCollector.Api.csproj" />
+    <Project Path="src/ObservabilityCollector.Tui/ObservabilityCollector.Tui.csproj" />
+    <Project Path="src/ObservabilityCollector.Host/ObservabilityCollector.Host.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/ObservabilityCollector.Contracts.Tests/ObservabilityCollector.Contracts.Tests.csproj" />
+    <Project Path="tests/ObservabilityCollector.Core.Tests/ObservabilityCollector.Core.Tests.csproj" />
+    <Project Path="tests/ObservabilityCollector.Client.Tests/ObservabilityCollector.Client.Tests.csproj" />
+    <Project Path="tests/ObservabilityCollector.Api.Tests/ObservabilityCollector.Api.Tests.csproj" />
+  </Folder>
+</Solution>
